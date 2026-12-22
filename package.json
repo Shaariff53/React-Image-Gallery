@@ -1,24 +1,19 @@
 {
   "name": "snapgallery",
-  "description": "A modern, responsive image gallery application built with React, TypeScript, and Tailwind CSS. Features seamless category filtering, beautiful lightbox viewing, and smooth animations.",
+  "description": "A responsive image gallery with category filters and a keyboard-accessible lightbox.",
   "version": "1.0.0",
   "type": "module",
-  "private": false,
-  "homepage": "https://github.com/yourusername/snapgallery",
+  "private": true,
+  "homepage": "https://github.com/Shaariff53/Image-Gallery",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/snapgallery.git"
+    "url": "https://github.com/Shaariff53/Image-Gallery.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/snapgallery/issues",
-    "email": "support@snapgallery.com"
+    "url": "https://github.com/Shaariff53/Image-Gallery/issues"
   },
   "license": "MIT",
-  "author": {
-    "name": "SnapGallery Contributors",
-    "email": "support@snapgallery.com",
-    "url": "https://github.com/yourusername"
-  },
+  "author": "Shaariff Mujtaba Bhatti",
   "keywords": [
     "gallery",
     "image-gallery",
