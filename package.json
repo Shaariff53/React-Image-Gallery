@@ -4,13 +4,13 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
-  "homepage": "https://github.com/Shaariff53/Image-Gallery",
+  "homepage": "https://github.com/Shaariff53/React-Image-Gallery",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Shaariff53/Image-Gallery.git"
+    "url": "https://github.com/Shaariff53/React-Image-Gallery.git"
   },
   "bugs": {
-    "url": "https://github.com/Shaariff53/Image-Gallery/issues"
+    "url": "https://github.com/Shaariff53/React-Image-Gallery/issues"
   },
   "license": "MIT",
   "author": "Shaariff Mujtaba Bhatti",

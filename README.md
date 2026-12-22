@@ -1,6 +1,6 @@
 # Image Gallery
 
-[![Tests](https://github.com/Shaariff53/Image-Gallery/actions/workflows/test.yml/badge.svg)](https://github.com/Shaariff53/Image-Gallery/actions/workflows/test.yml)
+[![Tests](https://github.com/Shaariff53/React-Image-Gallery/actions/workflows/test.yml/badge.svg)](https://github.com/Shaariff53/React-Image-Gallery/actions/workflows/test.yml)
 
 A responsive image gallery with category filters and a full-screen lightbox that works by mouse or keyboard. Built with React and TypeScript.
 
@@ -22,8 +22,8 @@ React 18, TypeScript, Vite, Tailwind CSS, Vitest and Testing Library. GitHub Act
 Requires Node.js 18 or later.
 
 ```bash
-git clone https://github.com/Shaariff53/Image-Gallery.git
-cd Image-Gallery
+git clone https://github.com/Shaariff53/React-Image-Gallery.git
+cd React-Image-Gallery
 npm ci
 npm run dev
 ```
