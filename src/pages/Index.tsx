@@ -30,12 +30,9 @@ const Index = () => {
       { id: 8, src: people2, title: 'The Craftsman', category: 'people', description: 'Skilled hands at work' },
     ];
 
-    const categories = ['all', 'nature', 'city', 'animals', 'people'];
-
     // ============================================
     // STATE - Track current filter and lightbox state
     // ============================================
-    let currentCategory = 'all';
     let currentImageIndex = -1;
     let filteredImages = [...images];
 
@@ -60,7 +57,6 @@ const Index = () => {
 
     // Filter images by category
     function filterImages(category: string) {
-      currentCategory = category;
       filteredImages = category === 'all' 
         ? [...images] 
         : images.filter(img => img.category === category);
@@ -94,8 +90,17 @@ const Index = () => {
           </div>
         `;
 
-        // Click to open lightbox
+        // Open the lightbox by click or keyboard
+        item.tabIndex = 0;
+        item.setAttribute('role', 'button');
+        item.setAttribute('aria-label', `View ${image.title}`);
         item.addEventListener('click', () => openLightbox(index));
+        item.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(index);
+          }
+        });
 
         galleryGrid.appendChild(item);
       });
@@ -211,6 +216,7 @@ const Index = () => {
     // Cleanup
     return () => {
       document.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = '';
     };
   }, []);
 
@@ -238,7 +244,7 @@ const Index = () => {
       </nav>
 
       {/* Gallery Grid */}
-      <main className="gallery-grid" role="list" aria-label="Image gallery">
+      <main className="gallery-grid" aria-label="Image gallery">
         {/* Gallery items rendered by JavaScript */}
       </main>
 
